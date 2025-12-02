@@ -1,0 +1,8 @@
+main
+main.exe
+bin/
+
+.env
+
+.vscode/
+.idea/
